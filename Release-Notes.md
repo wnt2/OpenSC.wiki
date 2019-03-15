@@ -1,4 +1,4 @@
-# Version 1.0 (March 1, 2019)
+# OpenSC Version 1.0 (March 1, 2019)
 
 A functional OpenSC is released. 
 
