@@ -1,0 +1,1 @@
+OpenSC version 1.0 (March 2019)
